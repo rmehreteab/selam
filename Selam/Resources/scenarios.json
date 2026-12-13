@@ -1,0 +1,62 @@
+{
+  "scenarios": [
+    {
+      "id": "wedding",
+      "title": "Meet someone at a wedding",
+      "partnerName": "Yonas",
+      "partnerDescription": "A friendly guy about your age, a friend of the groom",
+      "partnerAddressee": "m",
+      "icon": "party.popper.fill",
+      "setting": "You're at a cousin's wedding reception. Yonas sits down next to you and starts chatting.",
+      "culturalNote": "Greetings in Tigrinya often come in a long, warm chain. Asking back with ንስኻኸ? (and you?) keeps it going.",
+      "steps": [
+        { "partner": "selam", "expect": ["selam"], "hint": "Say hello back. The same word works!" },
+        { "partner": "how_are_you_{g}", "expect": ["im_fine", "im_good", "thanks"], "hint": "Tell him you're fine or good." },
+        { "partner": "your_name_{g}", "expect": ["my_name_is"], "hint": "Use “My name is _” with your own name in the middle." },
+        { "partner": "where_from_{g}", "expect": ["from_eritrea", "from_tigray", "from_america"], "hint": "Say where you're from: “I'm from …”." },
+        { "partner": "bye_{g}", "expect": ["bye_m"], "hint": "Say goodbye. Yonas is a man, so use the masculine form." }
+      ],
+      "extraPartnerIds": ["im_fine", "im_good", "okay", "thanks", "sorry"],
+      "extraLearnerIds": ["and_you_m", "how_are_you_m", "your_name_m", "where_from_m", "thanks", "yes", "no", "okay", "sorry", "i_dont_know"]
+    },
+    {
+      "id": "coffee",
+      "title": "Coffee with Aunt Saba",
+      "partnerName": "Aunt Saba",
+      "partnerDescription": "Your mother's older sister, hosting a coffee ceremony",
+      "partnerAddressee": "pl",
+      "icon": "cup.and.saucer.fill",
+      "setting": "You're visiting Aunt Saba. She's roasting beans and the jebena is on the stove.",
+      "culturalNote": "Address elders with the plural (respectful) forms, like ከመይ ኣለኹም? and ደሓን ኩኑ. It's normal to accept at least one cup.",
+      "steps": [
+        { "partner": "selam", "expect": ["selam", "good_morning_pl", "how_are_you_pl"], "hint": "Greet her. Bonus: use the respectful plural “How are you?”." },
+        { "partner": "how_are_you_{g}", "expect": ["im_fine", "im_good", "thanks"], "hint": "Tell her you're fine. You can ask back with the respectful “And you?”." },
+        { "partner": "want_coffee_{g}", "expect": ["yes_thanks", "yes", "no_thanks"], "hint": "Accept the coffee: “Yes, thank you”." },
+        { "partner": "delicious", "expect": ["delicious", "thanks", "thanks_a_lot", "yes"], "hint": "Agree that it's delicious, or thank her." },
+        { "partner": "want_coffee_{g}", "expect": ["enough", "yes_thanks", "no_thanks", "thanks_a_lot"], "hint": "Politely say that's enough for you." },
+        { "partner": "bye_{g}", "expect": ["bye_pl"], "hint": "Say goodbye respectfully, with the plural form." }
+      ],
+      "extraPartnerIds": ["im_fine", "thanks", "okay", "yes", "bread", "water"],
+      "extraLearnerIds": ["and_you_pl", "please_pl", "water", "bread", "tea", "coffee", "okay", "sorry"]
+    },
+    {
+      "id": "market",
+      "title": "Shopping at the market",
+      "partnerName": "Shopkeeper",
+      "partnerDescription": "A busy vendor at a market stall in Asmara",
+      "partnerAddressee": "m",
+      "icon": "basket.fill",
+      "setting": "You stop at a small stall selling bread and coffee beans.",
+      "culturalNote": "Asking ክንደይ እዩ? (how much?) is everyday market talk. Prices are in nakfa (ናቕፋ).",
+      "steps": [
+        { "partner": "what_want_{g}", "expect": ["i_want_this", "coffee", "bread", "tea", "water"], "hint": "Point and say “I want this”, or name something." },
+        { "partner": "okay", "expect": ["how_much"], "hint": "Ask how much it is." },
+        { "partner": "ten_nakfa", "expect": ["expensive", "okay", "yes"], "hint": "React: say it's expensive, or just say okay." },
+        { "partner": "five_nakfa", "expect": ["okay", "yes_thanks", "thanks"], "hint": "Accept the deal with “Okay” or “Thank you”." },
+        { "partner": "bye_{g}", "expect": ["bye_m"], "hint": "Say goodbye to the shopkeeper (he's a man)." }
+      ],
+      "extraPartnerIds": ["thanks", "yes", "no", "sorry", "five_nakfa", "ten_nakfa"],
+      "extraLearnerIds": ["selam", "please_m", "no_thanks", "sorry", "n1", "n2", "n3"]
+    }
+  ]
+}

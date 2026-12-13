@@ -1,0 +1,47 @@
+{
+  "units": [
+    {
+      "id": "u1", "title": "Greetings", "subtitle": "ሰላም! Say hello like family", "icon": "hand.wave.fill",
+      "lessons": [
+        { "id": "u1l1", "title": "Hello", "phraseIds": ["selam", "im_fine", "im_good", "thanks"] },
+        { "id": "u1l2", "title": "How are you?", "phraseIds": ["how_are_you_m", "how_are_you_f", "how_are_you_pl", "selam", "im_fine"] },
+        { "id": "u1l3", "title": "Mornings & goodbyes", "phraseIds": ["good_morning_m", "good_morning_f", "bye_m", "bye_f", "bye_pl"] }
+      ]
+    },
+    {
+      "id": "u2", "title": "The basics", "subtitle": "Yes, no, please, thank you", "icon": "checkmark.bubble.fill",
+      "lessons": [
+        { "id": "u2l1", "title": "Yes & no", "phraseIds": ["yes", "no", "okay", "thanks_a_lot"] },
+        { "id": "u2l2", "title": "Being polite", "phraseIds": ["please_m", "please_f", "sorry", "yes_thanks", "no_thanks"] }
+      ]
+    },
+    {
+      "id": "u3", "title": "Introductions", "subtitle": "Who are you, where are you from?", "icon": "person.2.fill",
+      "lessons": [
+        { "id": "u3l1", "title": "Names", "phraseIds": ["my_name_is_saba", "your_name_m", "your_name_f", "and_you_m", "and_you_f"] },
+        { "id": "u3l2", "title": "Where from?", "phraseIds": ["where_from_m", "where_from_f", "from_eritrea", "from_tigray", "from_america"] }
+      ]
+    },
+    {
+      "id": "u4", "title": "Coffee ceremony", "subtitle": "ቡን: the heart of every visit", "icon": "cup.and.saucer.fill",
+      "lessons": [
+        { "id": "u4l1", "title": "At the table", "phraseIds": ["coffee", "tea", "water", "bread", "injera"] },
+        { "id": "u4l2", "title": "Being a good guest", "phraseIds": ["want_coffee_m", "want_coffee_f", "delicious", "enough", "yes_thanks"] }
+      ]
+    },
+    {
+      "id": "u5", "title": "Family", "subtitle": "ስድራ: the people who matter", "icon": "house.fill",
+      "lessons": [
+        { "id": "u5l1", "title": "My family", "phraseIds": ["family", "my_mother", "my_father", "my_brother", "my_sister"] }
+      ]
+    },
+    {
+      "id": "u6", "title": "Numbers & market", "subtitle": "Count, ask prices, shop", "icon": "basket.fill",
+      "lessons": [
+        { "id": "u6l1", "title": "One to five", "phraseIds": ["n1", "n2", "n3", "n4", "n5"] },
+        { "id": "u6l2", "title": "Six to ten", "phraseIds": ["n6", "n7", "n8", "n9", "n10"] },
+        { "id": "u6l3", "title": "At the market", "phraseIds": ["how_much", "expensive", "five_nakfa", "i_want_this", "okay"] }
+      ]
+    }
+  ]
+}
